@@ -1,0 +1,28 @@
+{
+  "recommendations": [
+    // Python Development
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "ms-python.black-formatter",
+
+    // API Testing
+    "rangav.vscode-thunder-client",
+    "humao.rest-client",
+
+    // File Format Support
+    "tamasfe.even-better-toml",
+
+    // Code Quality & Documentation
+    "njpwerner.autodocstring",
+    "ms-python.pylint",
+
+    // Git
+    "eamodio.gitlens",
+
+    // General Productivity
+    "usernamehw.errorlens",
+    "oderwat.indent-rainbow",
+    "streetsidesoftware.code-spell-checker"
+  ]
+}

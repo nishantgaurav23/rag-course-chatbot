@@ -14,18 +14,41 @@ venv/
 env/
 ENV/
 
-# ChromaDB
+# ChromaDB (vector database storage)
 backend/chroma_db/
+*.db
+*.sqlite3
 
 # Uploads
 uploads/
 
-# IDE
-.vscode/
+# Package manager locks (auto-generated)
+uv.lock
+poetry.lock
+Pipfile.lock
+
+# IDE (keep .vscode/ and .claude/ - they're project configs)
 .idea/
 *.swp
 *.swo
 
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
 # OS
 .DS_Store
 Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

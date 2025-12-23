@@ -1,0 +1,68 @@
+# Claude Code Ignore Patterns
+# Files and directories that Claude Code should ignore when analyzing the codebase
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+
+# Environment Variables (contains secrets!)
+.env
+.env.local
+.env.*.local
+
+# Vector Database (large binary data)
+chroma_db/
+*.db
+*.sqlite3
+
+# Package Manager Locks (auto-generated)
+uv.lock
+poetry.lock
+Pipfile.lock
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Documentation Builds
+docs/_build/
+site/
+
+# Jupyter Notebooks Checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
